@@ -1,5 +1,18 @@
 The relationship etreedb.org [db] has had with ibiblio is decades old.  db has prospered because of it and I'm very grateful for the consistent support ibiblio has given to the project.
 
-db needs a rewrite.  The last major updates were done in 2011 and much of the code for the site still has roots in the original design from 1999.  Also, db does not have a brand.  The tainted name of `etree` continues to darken the doorstep of etreedb.org.  To solve these problems I propose a brand new website built on the backbone of the db database: lcdb.org [lcdb].  Building this new site will take time so db will continue to run and lcdb will be built on the same database so the sites will live in tandem.  Moving to lcdb will take years.
+db needs a rewrite.  The last major updates were done in 2011 and much of the code for the site still has roots in the original design from 1999.  Also, db does not have a brand.  The tainted name of `etree` continues to darken the doorstep of etreedb.org.  To solve these problems I propose a brand new website built on the backbone of the db database: The Live Concert Database (lcdb.org [lcdb]).  Building this new site will take time so db will continue to run and lcdb will be built on the same database so the sites will live in tandem.  Moving to lcdb will take years.
 
-The design of ibiblio's website support is insufficient for the lcdb project.  
+The design of ibiblio's website support is insufficient for the lcdb project.  @cmpalmer of ibiblio has said Google Cloud is an option for a third party dev-ops platform that ibiblio can support and this proposal is for ibiblio to provide the billing account for the Google Cloud project `lcdb-org` owned by the lcdb.org organization and setup through the user admin@lcdb.org via https://admin.google.com
+
+The `lcdb-org` project already exists on Google Cloud https://console.cloud.google.com/home/dashboard?organizationId=395873936451&project=lcdb-org and it is serving https://lcdb.org at this time.  I propose ibiblio resources be added to this existing project so they have administrative and billing access.  ibiblio can set up budgets within Google Cloud. 
+
+As a full-time software engineer, I recommend Google Cloud to all my customers.  I set up and manage their projects as part of my work and I'm very adept at Google Cloud.  I would not need ibiblio's help with configuring the project on `lcdb-org` but I'm very open to teaching ibiblio my methods of Google Cloud development.  
+
+The Live Concert Database project uses many websites and services to get the job done.  These are the expected services and how they are configured in Google Cloud
+
+* https://github.com/lcdborg/lcdb.org - This is the publicly available git repository for https://lcdb.org
+
+* https://lcdb.org - This site is a Next JS application that uses https://graphql.lcdb.org as a data source.  It will be served via Cloud Run and new builds are triggered when the tag `production` is assigned to a release on github.
+
+* https://staging.lcdb.org - This is the development site for https://lcdb.org.  Commits to the main branch of the git repository will trigger a new build on Cloud Run.
+
