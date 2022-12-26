@@ -22,12 +22,14 @@ The Live Concert Database project uses many websites and services to get the job
 
 * https://staging.lcdb.org - This is the development site for https://lcdb.org.  Commits to the main branch of the git repository will trigger a new build on Cloud Run.
 
-* https://github.com/lcdb.org/graphql.lcdb.org - This is the publicly available git repository for https://graphql.lcdb.org
+* https://github.com/lcdborg/graphql.lcdb.org - This is the publicly available git repository for https://graphql.lcdb.org
 
 * https://graphql.lcdb.org - This is the heart of lcdb.  This site will connect to the same database as https://etreedb.org and will be developed over time.  It will also connect to Meilisearch.  It will be served via Cloud Run and new builds are triggered when the tag `production` is assigned to a release on github.
 
 * https://graphql.staging.lcdb.org - This is the development site for https://graphql.lcdb.org.  Commits to the main branch of the git repository will trigger a new build on Cloud Run.  The production database will be used for staging databases too.
 
-* worker-lcdb-org - A GCE instance that runs the same code base as https://graphql.lcdb.org and is used for a constantly running queue and maintenance of the database and application.
+* worker-lcdb-org - A GCE instance that runs the same code base as https://graphql.lcdb.org and is used for a constantly running queue and maintenance of the database and application.  This will be created via an Instance Template in Google Cloud.
 
-* meilisearch-lcdb-org - A GCE instance that runs Meilisearch.  This will be used for a document database for searching lcdb data.
+* https://github.com/lcdborg/meilisearch - A small git project for a Docker image for meilisearch-lcdb-org.
+
+* meilisearch-lcdb-org - A GCE instance that runs Meilisearch.  This will be used for a document database for searching lcdb data.  This will be created via an Instance Template in Google Cloud.
