@@ -1,0 +1,1 @@
+[Proposal for ibiblio sponsorship](proposal-for-ibiblio-sponsorship)
