@@ -10,9 +10,24 @@ As a full-time software engineer, I recommend Google Cloud to all my customers. 
 
 The Live Concert Database project uses many websites and services to get the job done.  These are the expected services and how they are configured in Google Cloud
 
+* https://github.com/TomHAnderson/etreedb.org - The private git repository for https://etreedb.org
+
+* MySQL server - A Standard machine type with 1 vCPU, 3.75 GB, the smallest available through Google Cloud, may be sufficient for the time being.  The server will be single zone without high availability.  It will only be accessible via a private network with no public IP address.
+
+* https://etreedb.org - The legacy site will run on Google Cloud and share the database server with https://graphql.lcdb.org  It will be deployed on Cloud Run.
+
 * https://github.com/lcdborg/lcdb.org - This is the publicly available git repository for https://lcdb.org
 
 * https://lcdb.org - This site is a Next JS application that uses https://graphql.lcdb.org as a data source.  It will be served via Cloud Run and new builds are triggered when the tag `production` is assigned to a release on github.
 
 * https://staging.lcdb.org - This is the development site for https://lcdb.org.  Commits to the main branch of the git repository will trigger a new build on Cloud Run.
 
+* https://github.com/lcdb.org/graphql.lcdb.org - This is the publicly available git repository for https://graphql.lcdb.org
+
+* https://graphql.lcdb.org - This is the heart of lcdb.  This site will connect to the same database as https://etreedb.org and will be developed over time.  It will also connect to Meilisearch.  It will be served via Cloud Run and new builds are triggered when the tag `production` is assigned to a release on github.
+
+* https://graphql.staging.lcdb.org - This is the development site for https://graphql.lcdb.org.  Commits to the main branch of the git repository will trigger a new build on Cloud Run.  The production database will be used for staging databases too.
+
+* worker-lcdb-org - A GCE instance that runs the same code base as https://graphql.lcdb.org and is used for a constantly running queue and maintenance of the database and application.
+
+* meilisearch-lcdb-org - A GCE instance that runs Meilisearch.  This will be used for a document database for searching lcdb data.
