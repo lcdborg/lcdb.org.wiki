@@ -13,7 +13,7 @@ The following network diagram shows the relationships between services and sites
 ![network diagram](https://user-images.githubusercontent.com/493920/209578549-045ce6f5-ab44-4b6c-88d5-b6b920a1c815.png)
 
 
-The Live Concert Database project uses many websites and services to get the job done.  These are the expected services and how they are configured in Google Cloud.  Here is the cost estimate from Google Cloud:
+The Live Concert Database project uses many websites and services to get the job done.  These are the expected services and how they are configured in Google Cloud.  **Here is the cost estimate from Google Cloud:**
 
 https://cloud.google.com/products/calculator/#id=14167a17-af08-48e7-8539-60b1987b7a6f
 
