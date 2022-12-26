@@ -10,6 +10,9 @@ The `lcdb-org` project already exists on Google Cloud https://console.cloud.goog
 
 As a full-time software engineer, I recommend Google Cloud to all my customers.  I set up and manage their projects as part of my work and I'm very adept at Google Cloud.  I would not need ibiblio's help with configuring the project on `lcdb-org` but I'm very open to learning from and teaching ibiblio my methods of Google Cloud development.  
 
+**Here is the cost estimate from Google Cloud:**
+https://cloud.google.com/products/calculator/#id=14167a17-af08-48e7-8539-60b1987b7a6f
+
 The following network diagram shows the relationships between services and sites.
 
 ![network diagram](https://user-images.githubusercontent.com/493920/209578549-045ce6f5-ab44-4b6c-88d5-b6b920a1c815.png)
@@ -41,7 +44,4 @@ The Live Concert Database project uses many websites and services to get the job
 
 * meilisearch-lcdb-org - A GCE instance that runs Meilisearch.  This will be used for a document database for searching lcdb data.  This will be created via an Instance Template in Google Cloud.
 
-
-**Here is the cost estimate from Google Cloud:**
-https://cloud.google.com/products/calculator/#id=14167a17-af08-48e7-8539-60b1987b7a6f
 
