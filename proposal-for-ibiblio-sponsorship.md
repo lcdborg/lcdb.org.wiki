@@ -1,6 +1,8 @@
-The relationship etreedb.org [db] has had with ibiblio is decades old.  db has prospered because of it and I'm very grateful for the consistent support ibiblio has given to the project.
+The relationship etreedb.org [db] has had with ibiblio is decades old.  db has prospered because of it and I'm very grateful for the consistent support ibiblio has given to the project.  I started writing a document for Mark and me for how to steer the future of db and I got stuck when I got to Google Cloud.  db has always been a non-entity so we cannot collect donations such as server resources.  Leaning on ibiblio for these resources is a privilege I am grateful for and won't take for granted.
 
 db needs a rewrite.  The last major updates were done in 2011 and much of the code for the site still has roots in the original design from 1999.  Also, db does not have a brand.  The tainted name of `etree` continues to darken the doorstep of etreedb.org.  To solve these problems I propose a brand new website built on the backbone of the db database: The Live Concert Database (lcdb.org [lcdb]).  Building this new site will take time so db will continue to run and lcdb will be built on the same database so the sites will live in tandem.  Moving to lcdb will take years.
+
+Over the years I have explored ways to rewrite db such as api.lcdb.org, api.etreedb.org, trove.lcdb.org, search.etreedb.org, and more.  I am confident my technical skills are now up to the task and the design I present below will carry lcdb far into the future.
 
 The design of ibiblio's website support is insufficient for the lcdb project.  @cmpalmer of ibiblio has said Google Cloud is an option for a third party dev-ops platform that ibiblio can support and this proposal is for ibiblio to provide the billing account for the Google Cloud project `lcdb-org` owned by the lcdb.org organization and setup through the user admin@lcdb.org via https://admin.google.com
 
@@ -42,3 +44,4 @@ The Live Concert Database project uses many websites and services to get the job
 
 **Here is the cost estimate from Google Cloud:**
 https://cloud.google.com/products/calculator/#id=14167a17-af08-48e7-8539-60b1987b7a6f
+
