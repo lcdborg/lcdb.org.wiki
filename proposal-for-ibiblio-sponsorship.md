@@ -8,7 +8,7 @@ The design of ibiblio's website support is insufficient for the lcdb project.  @
 
 The `lcdb-org` project already exists on Google Cloud https://console.cloud.google.com/home/dashboard?organizationId=395873936451&project=lcdb-org and it is serving https://lcdb.org at this time.  I propose ibiblio resources be added to this existing project so they have administrative and billing access.  ibiblio can set up budgets within Google Cloud. 
 
-As a full-time software engineer, I recommend Google Cloud to all my customers.  I set up and manage their projects as part of my work and I'm very adept at Google Cloud.  I would not need ibiblio's help with configuring the project on `lcdb-org` but I'm very open to teaching ibiblio my methods of Google Cloud development.  
+As a full-time software engineer, I recommend Google Cloud to all my customers.  I set up and manage their projects as part of my work and I'm very adept at Google Cloud.  I would not need ibiblio's help with configuring the project on `lcdb-org` but I'm very open to learning from and teaching ibiblio my methods of Google Cloud development.  
 
 The following network diagram shows the relationships between services and sites.
 
