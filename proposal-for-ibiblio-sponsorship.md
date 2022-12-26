@@ -1,0 +1,5 @@
+The relationship etreedb.org [db] has had with ibiblio is decades old.  db has prospered because of it and I'm very grateful for the consistent support ibiblio has given to the project.
+
+db needs a rewrite.  The last major updates were done in 2011 and much of the code for the site still has roots in the original design from 1999.  Also, db does not have a brand.  The tainted name of `etree` continues to darken the doorstep of etreedb.org.  To solve these problems I propose a brand new website built on the backbone of the db database: lcdb.org [lcdb].  Building this new site will take time so db will continue to run and lcdb will be built on the same database so the sites will live in tandem.  Moving to lcdb will take years.
+
+The design of ibiblio's website support is insufficient for the lcdb project.  
